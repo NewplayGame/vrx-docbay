@@ -59,7 +59,8 @@ def upload(rows, media, remote):
         if result.returncode:
             raise RuntimeError(f"Upload failed for {row['key']}\n{result.stderr}\n{result.stdout}")
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    # Local Wrangler commands share a single SQLite-backed R2 store.
+    with ThreadPoolExecutor(max_workers=4 if remote else 1) as pool:
         for count, _ in enumerate(pool.map(put, rows), 1):
             if count % 20 == 0 or count == len(rows):
                 print(f"Uploaded {count}/{len(rows)}", flush=True)
