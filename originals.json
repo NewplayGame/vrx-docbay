@@ -1,0 +1,947 @@
+[
+  {
+    "key": "zh/tutorials/VRX-平台注册与充值教程-中文.mp4",
+    "bytes": 7430148,
+    "sha256": "37c4a9d5b74977a6e21fbcf23e9c8d316b8f8b6c91581978e5a404240ce7a3fb",
+    "file": "37c4a9d5b74977a6e21fbcf23e9c8d316b8f8b6c91581978e5a404240ce7a3fb.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "en/tutorials/VRX-Registration-and-Deposit-Tutorial-English.mp4",
+    "bytes": 7183986,
+    "sha256": "57f8cdef82a4ab9fc65273c61641f546afbedaacc2108905a5dcaf4259dd86a4",
+    "file": "57f8cdef82a4ab9fc65273c61641f546afbedaacc2108905a5dcaf4259dd86a4.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "shared/brand/vrx.png",
+    "bytes": 352430,
+    "sha256": "0365051ccbe262e16eca880485b7fab631104d59bd595d873de82dd7bec5d967",
+    "file": "0365051ccbe262e16eca880485b7fab631104d59bd595d873de82dd7bec5d967.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "en/tutorials/20261126/VRX-Account-Transfer-Tutorial-English.mp4",
+    "bytes": 6948189,
+    "sha256": "6d51436cf7ff91ba12feac3817314b1fc13a7447dba0f46007fb063c89e238ac",
+    "file": "6d51436cf7ff91ba12feac3817314b1fc13a7447dba0f46007fb063c89e238ac.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "zh/tutorials/20261126/VRX-账户划转教程-中文.mp4",
+    "bytes": 6691321,
+    "sha256": "3c9235c9894aa6f52a16bbc2ce286173ab2949f7d7dde9d38e8e4d9de955ddd9",
+    "file": "3c9235c9894aa6f52a16bbc2ce286173ab2949f7d7dde9d38e8e4d9de955ddd9.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "en/tutorials/20261126/VRX-VCA-Purchase-Tutorial-English.mp4",
+    "bytes": 6950868,
+    "sha256": "7ce1288d17bbb196c8a248e467cd621812be031453fa6d9cae416d34de13ac08",
+    "file": "7ce1288d17bbb196c8a248e467cd621812be031453fa6d9cae416d34de13ac08.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "zh/tutorials/20261126/VRX-VCA购买教程-中文.mp4",
+    "bytes": 7269742,
+    "sha256": "162178273984034b3f19edcfce46de448961343d724d14c83af5cadf8e0d270a",
+    "file": "162178273984034b3f19edcfce46de448961343d724d14c83af5cadf8e0d270a.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "en/tutorials/20261126/VRX-Dual-Token-Staking-Tutorial-English.mp4",
+    "bytes": 8334623,
+    "sha256": "87be1da490a595af8ec60d6678470f04aafa4b68b22c65aea743849cf0dc3794",
+    "file": "87be1da490a595af8ec60d6678470f04aafa4b68b22c65aea743849cf0dc3794.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "zh/tutorials/20261126/VRX-双币质押教程-中文.mp4",
+    "bytes": 7697621,
+    "sha256": "b07b3f3e52a2780a62786f0c582a196055c764c2584bb19eadde3a3f63eceed3",
+    "file": "b07b3f3e52a2780a62786f0c582a196055c764c2584bb19eadde3a3f63eceed3.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "en/tutorials/20261125/VRX-Essential-Tutorial-English.mp4",
+    "bytes": 15987397,
+    "sha256": "79f118eb17a6639da66d0c438ba90d49e78ad4f71479218f2c7a452e5eb68417",
+    "file": "79f118eb17a6639da66d0c438ba90d49e78ad4f71479218f2c7a452e5eb68417.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "zh/tutorials/20261125/VRX-基础操作教程-中文.mp4",
+    "bytes": 16305805,
+    "sha256": "0ab014fc69bcb1636a4596a5b05e0dce5b67f81101375951c187604907f9c256",
+    "file": "0ab014fc69bcb1636a4596a5b05e0dce5b67f81101375951c187604907f9c256.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "en/tutorials/20261125/VRX-Complete-Platform-Tutorial-English.mp4",
+    "bytes": 37910590,
+    "sha256": "410c27d9dbcb16188d13c57e3c6eb70db7caf83905428b7dddef58315c59edc3",
+    "file": "410c27d9dbcb16188d13c57e3c6eb70db7caf83905428b7dddef58315c59edc3.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "zh/tutorials/20261125/VRX-平台全流程教程-中文.mp4",
+    "bytes": 38071070,
+    "sha256": "ecfc4f1da641a7039ba29b2a7559e1e5a474a74f571f6939a99a87d129bd2afb",
+    "file": "ecfc4f1da641a7039ba29b2a7559e1e5a474a74f571f6939a99a87d129bd2afb.mp4",
+    "content_type": "video/mp4"
+  },
+  {
+    "key": "zh/20261127-copy/deck/VRX-生态与参与机制.pdf",
+    "bytes": 3397881,
+    "sha256": "066c0f13e9ceeaad0dbb30ff26f0825d98ef6490a99fbc2a65187bf73f649825",
+    "file": "066c0f13e9ceeaad0dbb30ff26f0825d98ef6490a99fbc2a65187bf73f649825.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-copy/deck/VRX-生态与参与机制.pptx",
+    "bytes": 10986504,
+    "sha256": "95cb8f8a5934649e854e4ebebf48a4d9ca1fd4b4a9425da7ae876c2b5089071f",
+    "file": "95cb8f8a5934649e854e4ebebf48a4d9ca1fd4b4a9425da7ae876c2b5089071f.pptx",
+    "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/01-一图读懂VRX.png",
+    "bytes": 3235481,
+    "sha256": "35c6f8dd3c66a9de930d77cb23ff1ba523220dfab7b065d4153368b5c10143c7",
+    "file": "35c6f8dd3c66a9de930d77cb23ff1ba523220dfab7b065d4153368b5c10143c7.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/01-一图读懂VRX.pdf",
+    "bytes": 2986584,
+    "sha256": "e9d21c2274e062a1b7a38057e70559ff4f5662100b7705429af8104f9ce77237",
+    "file": "e9d21c2274e062a1b7a38057e70559ff4f5662100b7705429af8104f9ce77237.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/02-三类资产与双路线.png",
+    "bytes": 1674454,
+    "sha256": "45307c6a43941d3ac68aed7194bec6183828ebb6eb89d9f5af95dd31a7d7dfa5",
+    "file": "45307c6a43941d3ac68aed7194bec6183828ebb6eb89d9f5af95dd31a7d7dfa5.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/02-三类资产与双路线.pdf",
+    "bytes": 4060981,
+    "sha256": "930366655645dfaa952eb39d20ec05868bc8181f9735be2abd86f011c3af6c58",
+    "file": "930366655645dfaa952eb39d20ec05868bc8181f9735be2abd86f011c3af6c58.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/03-资金配置75比25.png",
+    "bytes": 1695943,
+    "sha256": "b610ff7b110268c0b316227db4cd3c5e6dc264645fe9dd80129af386bc9ec733",
+    "file": "b610ff7b110268c0b316227db4cd3c5e6dc264645fe9dd80129af386bc9ec733.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/03-资金配置75比25.pdf",
+    "bytes": 3781909,
+    "sha256": "416796d5e4cdf5c771a22b8018cb147aab019b4164862cfd4dbeb5d7702e83e9",
+    "file": "416796d5e4cdf5c771a22b8018cb147aab019b4164862cfd4dbeb5d7702e83e9.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/04-静态质押机制.png",
+    "bytes": 1637673,
+    "sha256": "a5151b82833fd5843dfaba4769b662166a326656eeefe1ab0862a62b6589a9df",
+    "file": "a5151b82833fd5843dfaba4769b662166a326656eeefe1ab0862a62b6589a9df.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/04-静态质押机制.pdf",
+    "bytes": 3763710,
+    "sha256": "e49e28cda366ca45fc79dcdf4ad655901348c1090a2bee1e6ac31ff0ec15119c",
+    "file": "e49e28cda366ca45fc79dcdf4ad655901348c1090a2bee1e6ac31ff0ec15119c.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/05-静态收益测算.png",
+    "bytes": 1634841,
+    "sha256": "af01395bbf0daf9a7a4fd4498243b64d3804b2858a14f49447a18ae62d033545",
+    "file": "af01395bbf0daf9a7a4fd4498243b64d3804b2858a14f49447a18ae62d033545.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/05-静态收益测算.pdf",
+    "bytes": 3767274,
+    "sha256": "7182293b2bc2a2fe7f34742987bfb946632cfbd318c1433c50724ce9c8c275cf",
+    "file": "7182293b2bc2a2fe7f34742987bfb946632cfbd318c1433c50724ce9c8c275cf.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/06-动态奖励机制.png",
+    "bytes": 1822236,
+    "sha256": "b43c9b570b6868f3650975103cbbe2076e76bef1216d02d7e37c0e45b3996f39",
+    "file": "b43c9b570b6868f3650975103cbbe2076e76bef1216d02d7e37c0e45b3996f39.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/06-动态奖励机制.pdf",
+    "bytes": 3781313,
+    "sha256": "fef8c0e0637f9fb81da17c48d77401cba67081bd118645a214d73c8f8947b870",
+    "file": "fef8c0e0637f9fb81da17c48d77401cba67081bd118645a214d73c8f8947b870.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/07-动态收益测算.png",
+    "bytes": 1842921,
+    "sha256": "044599024e91d70666d0f6ced59889afb9bf5fb53a8afa821f3cb1aaddc900e6",
+    "file": "044599024e91d70666d0f6ced59889afb9bf5fb53a8afa821f3cb1aaddc900e6.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/07-动态收益测算.pdf",
+    "bytes": 3701590,
+    "sha256": "e3ea0021f5f3995f381fd115d5fb0b26b8e7de29e5123ac0054449836474a520",
+    "file": "e3ea0021f5f3995f381fd115d5fb0b26b8e7de29e5123ac0054449836474a520.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/08-二十代解锁条件.png",
+    "bytes": 1293856,
+    "sha256": "a39dc4e4de29e4852f76d5711d12892eb6d69c7f85aeede10fc093c731555d1d",
+    "file": "a39dc4e4de29e4852f76d5711d12892eb6d69c7f85aeede10fc093c731555d1d.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/08-二十代解锁条件.pdf",
+    "bytes": 3652725,
+    "sha256": "16d21b0ca9b6fafd55b1d1d6c1f7d061c3dea897d64de114f0b3179def5f4e61",
+    "file": "16d21b0ca9b6fafd55b1d1d6c1f7d061c3dea897d64de114f0b3179def5f4e61.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/09-领导等级与全球池.png",
+    "bytes": 1621065,
+    "sha256": "e7b27a0ddff2dd6efd445d445e50455a23955548dcfb7a470b0678f1ecdaa515",
+    "file": "e7b27a0ddff2dd6efd445d445e50455a23955548dcfb7a470b0678f1ecdaa515.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/09-领导等级与全球池.pdf",
+    "bytes": 3750726,
+    "sha256": "c496022839da50137f86ace50d70190e6faaba6f30392f83a3e997f6b73216a6",
+    "file": "c496022839da50137f86ace50d70190e6faaba6f30392f83a3e997f6b73216a6.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/10-收益领取与燃料记账.png",
+    "bytes": 1812834,
+    "sha256": "7a6902aa4b05ebebd8972cb762225e3b9a5200fdb00a88ed8a3621bcc5fb64ab",
+    "file": "7a6902aa4b05ebebd8972cb762225e3b9a5200fdb00a88ed8a3621bcc5fb64ab.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/10-收益领取与燃料记账.pdf",
+    "bytes": 3692500,
+    "sha256": "b5957e0a294ae5c4c3d7fbdb27f6394d49a1184fa705a91608cdc307ea09fe7a",
+    "file": "b5957e0a294ae5c4c3d7fbdb27f6394d49a1184fa705a91608cdc307ea09fe7a.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-compact/diagrams/VRX-经济模型与机制详图-中文10页.pdf",
+    "bytes": 36897826,
+    "sha256": "6fe7657b4ff0c12c102040326e305ef53f9d0f090a9c7e0d39fcd7d08575a7cc",
+    "file": "6fe7657b4ff0c12c102040326e305ef53f9d0f090a9c7e0d39fcd7d08575a7cc.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/posters/01-让资产进入新秩序.pdf",
+    "bytes": 3598020,
+    "sha256": "fe0e92324e7bd7cd515490f17c2363f3421936ad86f3bd88d6680ece8cf6f761",
+    "file": "fe0e92324e7bd7cd515490f17c2363f3421936ad86f3bd88d6680ece8cf6f761.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/posters/01-让资产进入新秩序.png",
+    "bytes": 3793700,
+    "sha256": "c9b9f12eda00723385e88eccb05280da55d7064327287aeadf07bf7b3b1fb513",
+    "file": "c9b9f12eda00723385e88eccb05280da55d7064327287aeadf07bf7b3b1fb513.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-current/posters/02-静态动态统一VCA.pdf",
+    "bytes": 1810489,
+    "sha256": "1b67014f155f1bdc188382a27278314a156baa8181615dab4b3d765b9c2636ed",
+    "file": "1b67014f155f1bdc188382a27278314a156baa8181615dab4b3d765b9c2636ed.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/posters/02-静态动态统一VCA.png",
+    "bytes": 5698522,
+    "sha256": "6aaef69d89c56a1ddb6eded0036c54c59a776569e339b1ab0301b891a5d51baa",
+    "file": "6aaef69d89c56a1ddb6eded0036c54c59a776569e339b1ab0301b891a5d51baa.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-current/posters/03-540天质押周期.pdf",
+    "bytes": 3381909,
+    "sha256": "a10fe0ab00489725d92a82a78e42c98bb1844678c1f8031850f99ccce32ad2c1",
+    "file": "a10fe0ab00489725d92a82a78e42c98bb1844678c1f8031850f99ccce32ad2c1.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/posters/03-540天质押周期.png",
+    "bytes": 6290649,
+    "sha256": "99da98705b4f8318fff9961b09af9c9036e103a4326c99df5bf8b44268825fa2",
+    "file": "99da98705b4f8318fff9961b09af9c9036e103a4326c99df5bf8b44268825fa2.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-current/posters/04-分工有序路径清晰.pdf",
+    "bytes": 3069215,
+    "sha256": "a06054c265aac43a88a81e6a18fea980f95a2a1c6522faa7a555490ec8d755ae",
+    "file": "a06054c265aac43a88a81e6a18fea980f95a2a1c6522faa7a555490ec8d755ae.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/posters/04-分工有序路径清晰.png",
+    "bytes": 5049516,
+    "sha256": "b5e251cb0867010300f5660c8bbba480d0d725798720b4dcd046ed1a43ca49d0",
+    "file": "b5e251cb0867010300f5660c8bbba480d0d725798720b4dcd046ed1a43ca49d0.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "zh/20261127-current/guides/VRX中文操作手册.pdf",
+    "bytes": 7656078,
+    "sha256": "ba3b6c919daf9181c9cd20f97766be56bea5b3879194d095454ca04226719ddc",
+    "file": "ba3b6c919daf9181c9cd20f97766be56bea5b3879194d095454ca04226719ddc.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/guides/VRX注册与充值教程.pdf",
+    "bytes": 2719995,
+    "sha256": "3c5390edec7950e932a73a684e8c31243c2ebb98312f51417d7ec8c49d531b6b",
+    "file": "3c5390edec7950e932a73a684e8c31243c2ebb98312f51417d7ec8c49d531b6b.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/guides/VRX提现与内部划转教程.pdf",
+    "bytes": 2573886,
+    "sha256": "103027faeb1a64ef6cbaba83ca5c0ed060a28a7617d3236503590afa36518b1d",
+    "file": "103027faeb1a64ef6cbaba83ca5c0ed060a28a7617d3236503590afa36518b1d.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/guides/VRX购买与质押教程.pdf",
+    "bytes": 3724002,
+    "sha256": "c9102c11bb2b1a91f1107f6af7dee066afcd9c4060af1ecd20f3491a0a4c3387",
+    "file": "c9102c11bb2b1a91f1107f6af7dee066afcd9c4060af1ecd20f3491a0a4c3387.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/20261127-current/guides/VRX收益领取与本金管理教程.pdf",
+    "bytes": 2524217,
+    "sha256": "a705c34df590fb38eb03d195d570dbd53722f1ba9d7b9387f0cb49a594d96d8c",
+    "file": "a705c34df590fb38eb03d195d570dbd53722f1ba9d7b9387f0cb49a594d96d8c.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/whalecast/20261125/鲸声播客-产品发布会-黑金深蓝版.pdf",
+    "bytes": 14219439,
+    "sha256": "3629c2210ce9362e538985aa52811e1ef83082174b129e788e21cc5e94304736",
+    "file": "3629c2210ce9362e538985aa52811e1ef83082174b129e788e21cc5e94304736.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "key": "zh/whalecast/20261125/鲸声播客-产品发布会-黑金深蓝版.pptx",
+    "bytes": 75886770,
+    "sha256": "f40c299e7d8a0301cd69673cc2540a8da62eec4802a75534aefa99be4733807d",
+    "file": "f40c299e7d8a0301cd69673cc2540a8da62eec4802a75534aefa99be4733807d.pptx",
+    "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Black-512x512.png",
+    "bytes": 32168,
+    "sha256": "5a1217f3e10349e7ea703b9b6f6bc77b08a0de9cd17c4d639ed645e5bb6242bc",
+    "file": "5a1217f3e10349e7ea703b9b6f6bc77b08a0de9cd17c4d639ed645e5bb6242bc.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Black-64x64.png",
+    "bytes": 3001,
+    "sha256": "fdfcb903715d88b4933ffb160c4b997855fcc6b8be52247d385c37b88b345508",
+    "file": "fdfcb903715d88b4933ffb160c4b997855fcc6b8be52247d385c37b88b345508.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-1024x1024.png",
+    "bytes": 395311,
+    "sha256": "53b2c6b9c0ada2d4bb2fc190e07f6e00f0f9b5e9beed82f250c11f4905dc18ed",
+    "file": "53b2c6b9c0ada2d4bb2fc190e07f6e00f0f9b5e9beed82f250c11f4905dc18ed.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-128x128.png",
+    "bytes": 14895,
+    "sha256": "c3cda17f2a2cc1c89ace3e3b847d2832a2b56f03a92279b274c69f4420809f16",
+    "file": "c3cda17f2a2cc1c89ace3e3b847d2832a2b56f03a92279b274c69f4420809f16.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-16x16.png",
+    "bytes": 1106,
+    "sha256": "5ba49f5a6e66c34af1247d78f4f72f3ff0077b6bf690426871d5a9fc17250239",
+    "file": "5ba49f5a6e66c34af1247d78f4f72f3ff0077b6bf690426871d5a9fc17250239.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-256x256.png",
+    "bytes": 45011,
+    "sha256": "5e7a00169afdfe83958e97fa146e3ef3720c6f09b8feea222dd458edb67b99e2",
+    "file": "5e7a00169afdfe83958e97fa146e3ef3720c6f09b8feea222dd458edb67b99e2.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-32x32.png",
+    "bytes": 2754,
+    "sha256": "acf240ab080bc85bc6fabfdbd5e90c24a94412b6b7199cede12ee200ac49e231",
+    "file": "acf240ab080bc85bc6fabfdbd5e90c24a94412b6b7199cede12ee200ac49e231.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-48x48.png",
+    "bytes": 4669,
+    "sha256": "b16b101515bc55abb5a0c030c9fddfcf8df5412fae11324062d3f5d09777584d",
+    "file": "b16b101515bc55abb5a0c030c9fddfcf8df5412fae11324062d3f5d09777584d.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-512x512.png",
+    "bytes": 143350,
+    "sha256": "f6a0674c2de11fd09535676c2e5da35184f430a79d0d09321c1f90ef501d0fed",
+    "file": "f6a0674c2de11fd09535676c2e5da35184f430a79d0d09321c1f90ef501d0fed.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-Gold-64x64.png",
+    "bytes": 6442,
+    "sha256": "6d0d27d65c31dd7c94fd910eddec51487851d788862467876deabecc836d1154",
+    "file": "6d0d27d65c31dd7c94fd910eddec51487851d788862467876deabecc836d1154.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-White-512x512.png",
+    "bytes": 25448,
+    "sha256": "b97ee19caca8338374ba32d83d027aa2765cd20339169a0ade7b67084f9fa4cb",
+    "file": "b97ee19caca8338374ba32d83d027aa2765cd20339169a0ade7b67084f9fa4cb.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Symbol-White-64x64.png",
+    "bytes": 2177,
+    "sha256": "81398a13443f2afa16796cc2a1a240fdb5cc315a1eb324d336b966fc36a70e2e",
+    "file": "81398a13443f2afa16796cc2a1a240fdb5cc315a1eb324d336b966fc36a70e2e.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Stacked-Black-512x512.png",
+    "bytes": 39373,
+    "sha256": "28750588e3aa313e9384baf0cbb450d50b6000340624812352bd7695a7717b3e",
+    "file": "28750588e3aa313e9384baf0cbb450d50b6000340624812352bd7695a7717b3e.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Stacked-Gold-1024x1024.png",
+    "bytes": 427590,
+    "sha256": "12536e6b904a19476e7983a4fbca0c194e8a39c67a447e580d1fc6025290b62b",
+    "file": "12536e6b904a19476e7983a4fbca0c194e8a39c67a447e580d1fc6025290b62b.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Stacked-Gold-256x256.png",
+    "bytes": 47257,
+    "sha256": "3e64b78c36981839e75fca74a87f4454103ba9daf648fd3befc7bc101bfc4330",
+    "file": "3e64b78c36981839e75fca74a87f4454103ba9daf648fd3befc7bc101bfc4330.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Stacked-Gold-512x512.png",
+    "bytes": 150823,
+    "sha256": "3a0d2f129fdb79a8cf94f1cb9ec41746e13b2ef392fcc90605de4325ba0b3972",
+    "file": "3a0d2f129fdb79a8cf94f1cb9ec41746e13b2ef392fcc90605de4325ba0b3972.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Stacked-White-512x512.png",
+    "bytes": 30093,
+    "sha256": "b1e26cb1a6eca56a4bdfbe0fc1709f9977052ae7a2435d0a1548036c1825483e",
+    "file": "b1e26cb1a6eca56a4bdfbe0fc1709f9977052ae7a2435d0a1548036c1825483e.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Horizontal-Black-1024x384.png",
+    "bytes": 43263,
+    "sha256": "f4ce093ad8ac07a9770f2622d297309540b547e7e223de7d4db7f55bbd97f9b5",
+    "file": "f4ce093ad8ac07a9770f2622d297309540b547e7e223de7d4db7f55bbd97f9b5.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Horizontal-Gold-1024x384.png",
+    "bytes": 159308,
+    "sha256": "5aff532f24167177847dc5895c9f096670243c3ca9edf77b9e63ca59243976f8",
+    "file": "5aff532f24167177847dc5895c9f096670243c3ca9edf77b9e63ca59243976f8.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Horizontal-Gold-512x192.png",
+    "bytes": 49976,
+    "sha256": "e2cc63f3ac282647c9e10befefa762ed14f591254f8ec4d9936ee75b6b8aa8be",
+    "file": "e2cc63f3ac282647c9e10befefa762ed14f591254f8ec4d9936ee75b6b8aa8be.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VCA/VCA-R01-Horizontal-White-1024x384.png",
+    "bytes": 34038,
+    "sha256": "00a3b8ad90fd59c2611b855b99cb47d7c96fb55816c3b46e4003f118fa9369e4",
+    "file": "00a3b8ad90fd59c2611b855b99cb47d7c96fb55816c3b46e4003f118fa9369e4.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Black-512x512.png",
+    "bytes": 30327,
+    "sha256": "bac8f6221fa233d094007940986bd0e5e3700e46552a14ca633e907f1aefe2cf",
+    "file": "bac8f6221fa233d094007940986bd0e5e3700e46552a14ca633e907f1aefe2cf.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Black-64x64.png",
+    "bytes": 2893,
+    "sha256": "22c801bac42b5c4fa19bf3ab6b4a4d11769f638435393c554b29cdb621f9680c",
+    "file": "22c801bac42b5c4fa19bf3ab6b4a4d11769f638435393c554b29cdb621f9680c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-1024x1024.png",
+    "bytes": 435885,
+    "sha256": "7a4537ecc6da5de4d98935683e155f5fb47221f41bc5a27d178b1c80d5e3d1fe",
+    "file": "7a4537ecc6da5de4d98935683e155f5fb47221f41bc5a27d178b1c80d5e3d1fe.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-128x128.png",
+    "bytes": 13188,
+    "sha256": "5ca177a85dddeb91c8d5c24870460360668dee864480f87abcf5e9f68e9a56f0",
+    "file": "5ca177a85dddeb91c8d5c24870460360668dee864480f87abcf5e9f68e9a56f0.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-16x16.png",
+    "bytes": 1078,
+    "sha256": "68509c366456b067b7f428e30fb5851d003d8a88e1904abebadd7f63af5a947c",
+    "file": "68509c366456b067b7f428e30fb5851d003d8a88e1904abebadd7f63af5a947c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-256x256.png",
+    "bytes": 42336,
+    "sha256": "971bcb69953032480a6d091bd85c7d9d1f9ed551583b9113d8435bb0169977ca",
+    "file": "971bcb69953032480a6d091bd85c7d9d1f9ed551583b9113d8435bb0169977ca.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-32x32.png",
+    "bytes": 2391,
+    "sha256": "9d5814565d8f6e48ee6a2e27e1fefb81f9b6151a51c2056538f19ff373278b53",
+    "file": "9d5814565d8f6e48ee6a2e27e1fefb81f9b6151a51c2056538f19ff373278b53.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-48x48.png",
+    "bytes": 3886,
+    "sha256": "1154691239b56ededf7c6be315ec556217bf0bea12842f84db7f242c5b83405c",
+    "file": "1154691239b56ededf7c6be315ec556217bf0bea12842f84db7f242c5b83405c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-512x512.png",
+    "bytes": 144953,
+    "sha256": "32145e4728be0f7d667115ec8e1ef432201406ea6f3f386998fa3e7e4ffe3bdc",
+    "file": "32145e4728be0f7d667115ec8e1ef432201406ea6f3f386998fa3e7e4ffe3bdc.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-Gold-64x64.png",
+    "bytes": 5528,
+    "sha256": "ddfa6c0e112c5cd67e1181e0ecbf0489a788d3247db3cfcd6f53bc3c90fe5f7e",
+    "file": "ddfa6c0e112c5cd67e1181e0ecbf0489a788d3247db3cfcd6f53bc3c90fe5f7e.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-White-512x512.png",
+    "bytes": 24529,
+    "sha256": "79e778878922e97eb7d44f58f248f8332574e66d6d6238db8a68947a9cc6a39b",
+    "file": "79e778878922e97eb7d44f58f248f8332574e66d6d6238db8a68947a9cc6a39b.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Symbol-White-64x64.png",
+    "bytes": 2050,
+    "sha256": "95ec3f9ba176ef74136a87953ccce99bbfcf7f903faf72db2860142dac861e30",
+    "file": "95ec3f9ba176ef74136a87953ccce99bbfcf7f903faf72db2860142dac861e30.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Stacked-Black-512x512.png",
+    "bytes": 34167,
+    "sha256": "428106749bee8a4c3905c8a37528e382719f121a2623bfdb9dadf17c2ca2e9c0",
+    "file": "428106749bee8a4c3905c8a37528e382719f121a2623bfdb9dadf17c2ca2e9c0.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Stacked-Gold-1024x1024.png",
+    "bytes": 420701,
+    "sha256": "17d5d9020e9253f0864c198162b7c8b2620333e80cbebe82706979c120827b2c",
+    "file": "17d5d9020e9253f0864c198162b7c8b2620333e80cbebe82706979c120827b2c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Stacked-Gold-256x256.png",
+    "bytes": 40221,
+    "sha256": "b71dc35bd61efd4bb3e51d1bd1c1646e6dc0f7174a6edb3413fe36834bc0a22e",
+    "file": "b71dc35bd61efd4bb3e51d1bd1c1646e6dc0f7174a6edb3413fe36834bc0a22e.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Stacked-Gold-512x512.png",
+    "bytes": 138020,
+    "sha256": "ac700efbbafd352b2d1eb1fd8205c22243bd39eb4146afb514bfb58fd56803e3",
+    "file": "ac700efbbafd352b2d1eb1fd8205c22243bd39eb4146afb514bfb58fd56803e3.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Stacked-White-512x512.png",
+    "bytes": 26958,
+    "sha256": "1a723b79821c1cac486ba545459176764218e289600977e9da4e5948942405a6",
+    "file": "1a723b79821c1cac486ba545459176764218e289600977e9da4e5948942405a6.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Horizontal-Black-1024x384.png",
+    "bytes": 42226,
+    "sha256": "15be42fea16529584ac9183725fe61bb54cd1b86e4f2daee1221f0716b55c246",
+    "file": "15be42fea16529584ac9183725fe61bb54cd1b86e4f2daee1221f0716b55c246.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Horizontal-Gold-1024x384.png",
+    "bytes": 166905,
+    "sha256": "2624c2bfc606d031ad994b76ca071fe684f30fc612ec3c9168a5f217f3f865c0",
+    "file": "2624c2bfc606d031ad994b76ca071fe684f30fc612ec3c9168a5f217f3f865c0.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Horizontal-Gold-512x192.png",
+    "bytes": 47493,
+    "sha256": "106e6359be0e1c07b46689a91ef8a1eecbb6f1b932529ddeccec7c88dbe862d9",
+    "file": "106e6359be0e1c07b46689a91ef8a1eecbb6f1b932529ddeccec7c88dbe862d9.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VAI/VAI-R01-Horizontal-White-1024x384.png",
+    "bytes": 34285,
+    "sha256": "e107dfb7c6908c08d67461aa0dae80d9d45bb740065b9af7866a5f17c59f5910",
+    "file": "e107dfb7c6908c08d67461aa0dae80d9d45bb740065b9af7866a5f17c59f5910.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Black-512x512.png",
+    "bytes": 26675,
+    "sha256": "b07cfe9383569493fa77100aeafa81495b0f0ab761810630c9320c6d269ee6d7",
+    "file": "b07cfe9383569493fa77100aeafa81495b0f0ab761810630c9320c6d269ee6d7.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Black-64x64.png",
+    "bytes": 2748,
+    "sha256": "162f84aa39b519c92b557c6720c7cfbdbc0631346c43c8243975429df20e694c",
+    "file": "162f84aa39b519c92b557c6720c7cfbdbc0631346c43c8243975429df20e694c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-1024x1024.png",
+    "bytes": 335489,
+    "sha256": "d1f95f250f4faaecb569c47f1383d01fbf74d18def6236e80c5d2cf4536a94e9",
+    "file": "d1f95f250f4faaecb569c47f1383d01fbf74d18def6236e80c5d2cf4536a94e9.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-128x128.png",
+    "bytes": 12271,
+    "sha256": "c23759476f143903cc520ba08148ea1c7dc5236d7bce3929235407f12f4bfd51",
+    "file": "c23759476f143903cc520ba08148ea1c7dc5236d7bce3929235407f12f4bfd51.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-16x16.png",
+    "bytes": 1029,
+    "sha256": "9dbaac5e16bd0b6307bb9ef5b95ab1d8bf73212a02faacb524a44a4f3906c295",
+    "file": "9dbaac5e16bd0b6307bb9ef5b95ab1d8bf73212a02faacb524a44a4f3906c295.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-256x256.png",
+    "bytes": 35575,
+    "sha256": "d8bd3a03120e2489548f424183b338129b0f91f4cdf5865e3f0398ff51192841",
+    "file": "d8bd3a03120e2489548f424183b338129b0f91f4cdf5865e3f0398ff51192841.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-32x32.png",
+    "bytes": 2226,
+    "sha256": "d4c3739dc25c13e3bef9d4bca5d5e2c75a45dc8359de7c476c3feff9e8e3b570",
+    "file": "d4c3739dc25c13e3bef9d4bca5d5e2c75a45dc8359de7c476c3feff9e8e3b570.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-48x48.png",
+    "bytes": 3655,
+    "sha256": "7031e4e49e333cd6f44190e018eefdfdb570a22f2bafe5be6539157101cfb0a9",
+    "file": "7031e4e49e333cd6f44190e018eefdfdb570a22f2bafe5be6539157101cfb0a9.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-512x512.png",
+    "bytes": 117096,
+    "sha256": "e973cd198d7efd2b045f8d7fb6cff740b511e31ce244377f251d66e6686b8dfd",
+    "file": "e973cd198d7efd2b045f8d7fb6cff740b511e31ce244377f251d66e6686b8dfd.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-Gold-64x64.png",
+    "bytes": 5331,
+    "sha256": "2f792e4f457012f5eb238efffd2cde999e18675b493a2d340d4f6e4d003468ef",
+    "file": "2f792e4f457012f5eb238efffd2cde999e18675b493a2d340d4f6e4d003468ef.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-White-512x512.png",
+    "bytes": 20662,
+    "sha256": "0b8b405f0ae480438d89c90463721a6cde1626d63b64114fd044c30406a245dd",
+    "file": "0b8b405f0ae480438d89c90463721a6cde1626d63b64114fd044c30406a245dd.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Symbol-White-64x64.png",
+    "bytes": 1986,
+    "sha256": "767af3de2803f3c8ddfc7123a8aeb45d9a93ef159b9d0cc75e3f4db106a055a3",
+    "file": "767af3de2803f3c8ddfc7123a8aeb45d9a93ef159b9d0cc75e3f4db106a055a3.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Stacked-Black-512x512.png",
+    "bytes": 39011,
+    "sha256": "e764fb9ff76f734a50fb387a1c50992a5992ef3c4433b9c7dbbf40db99679859",
+    "file": "e764fb9ff76f734a50fb387a1c50992a5992ef3c4433b9c7dbbf40db99679859.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Stacked-Gold-1024x1024.png",
+    "bytes": 415081,
+    "sha256": "d1f387bf2a0aa7604ebcd940811646e037676d46c3567002675de7aa78e8c355",
+    "file": "d1f387bf2a0aa7604ebcd940811646e037676d46c3567002675de7aa78e8c355.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Stacked-Gold-256x256.png",
+    "bytes": 44384,
+    "sha256": "f8d2cfdcb8bafb26558ae058b058ca377db6b1bdf918fb4cb1b9b1d9ae635c7c",
+    "file": "f8d2cfdcb8bafb26558ae058b058ca377db6b1bdf918fb4cb1b9b1d9ae635c7c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Stacked-Gold-512x512.png",
+    "bytes": 142316,
+    "sha256": "cbe14d6bd2cb843def419eff6a694fe1ea5a8cd34295a8201f06bae0505d1523",
+    "file": "cbe14d6bd2cb843def419eff6a694fe1ea5a8cd34295a8201f06bae0505d1523.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Stacked-White-512x512.png",
+    "bytes": 29632,
+    "sha256": "20ff4a0f533e4d146e3c4f548ba441bbe22f001b9dd0b998b8528a2b87cebc31",
+    "file": "20ff4a0f533e4d146e3c4f548ba441bbe22f001b9dd0b998b8528a2b87cebc31.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Horizontal-Black-1024x384.png",
+    "bytes": 45024,
+    "sha256": "89bbb3f9349725d2c55f172a5974fb46076a6ee377ae99392e3620afb2920206",
+    "file": "89bbb3f9349725d2c55f172a5974fb46076a6ee377ae99392e3620afb2920206.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Horizontal-Gold-1024x384.png",
+    "bytes": 160698,
+    "sha256": "d6c4ce39ae94085004af0180b205764553d36f5269ea3b1bbf810563a1638091",
+    "file": "d6c4ce39ae94085004af0180b205764553d36f5269ea3b1bbf810563a1638091.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Horizontal-Gold-512x192.png",
+    "bytes": 48607,
+    "sha256": "1f85a20ee1569a1fc27725647e57d8a2342940b9e70df61ff9e332d481b35b85",
+    "file": "1f85a20ee1569a1fc27725647e57d8a2342940b9e70df61ff9e332d481b35b85.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VVA/VVA-R01-Horizontal-White-1024x384.png",
+    "bytes": 35097,
+    "sha256": "37ca697a0f33ebf4aa89b5aebd0d2b2224128f0b2c05cae92dd81d180dcb04db",
+    "file": "37ca697a0f33ebf4aa89b5aebd0d2b2224128f0b2c05cae92dd81d180dcb04db.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Black-128x128.png",
+    "bytes": 5692,
+    "sha256": "46648c4a9f33e6ab6c0e5195fa2133b59b2f6bae3c8599e0e74ec58bd123ead9",
+    "file": "46648c4a9f33e6ab6c0e5195fa2133b59b2f6bae3c8599e0e74ec58bd123ead9.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Black-512x512.png",
+    "bytes": 36245,
+    "sha256": "689b40e7ebae79a0b359b48b711417657ac5ec40acfd409db58a3eab91ec9873",
+    "file": "689b40e7ebae79a0b359b48b711417657ac5ec40acfd409db58a3eab91ec9873.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-1024x1024.png",
+    "bytes": 311992,
+    "sha256": "52ebcb1859d95a8453bedca99d74144e026c9454abfae99ce011167d8ed82a34",
+    "file": "52ebcb1859d95a8453bedca99d74144e026c9454abfae99ce011167d8ed82a34.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-128x128.png",
+    "bytes": 10908,
+    "sha256": "06abbb6f8d5ad61791a99f7dc73bbf14dbddd3179410e0ffb8c5ef7a12d1efe1",
+    "file": "06abbb6f8d5ad61791a99f7dc73bbf14dbddd3179410e0ffb8c5ef7a12d1efe1.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-256x256.png",
+    "bytes": 31111,
+    "sha256": "81df8baba499298fea023d38f795c4fe47ab0265b17c8892e69f352c7c2dd4c9",
+    "file": "81df8baba499298fea023d38f795c4fe47ab0265b17c8892e69f352c7c2dd4c9.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-32x32.png",
+    "bytes": 1599,
+    "sha256": "1c4678fed8778ab3254fa674caad3885456954e8fdfcc6082ede80b318f4e3c5",
+    "file": "1c4678fed8778ab3254fa674caad3885456954e8fdfcc6082ede80b318f4e3c5.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-48x48.png",
+    "bytes": 2761,
+    "sha256": "5aa974c3ca6b61d4b1d69bea47a67649cb5921bc1f64f130332590e5cbba6e9f",
+    "file": "5aa974c3ca6b61d4b1d69bea47a67649cb5921bc1f64f130332590e5cbba6e9f.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-512x512.png",
+    "bytes": 96412,
+    "sha256": "7195610926b8ff1328746efcf848a1d6ecc113b98dddf2929c7dd5f5d05365ad",
+    "file": "7195610926b8ff1328746efcf848a1d6ecc113b98dddf2929c7dd5f5d05365ad.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-Gold-64x64.png",
+    "bytes": 4116,
+    "sha256": "95c5c370e8e309d89d4c5da60250eecc15a77d38416a69778961aa8bfc0f2c21",
+    "file": "95c5c370e8e309d89d4c5da60250eecc15a77d38416a69778961aa8bfc0f2c21.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-White-128x128.png",
+    "bytes": 3944,
+    "sha256": "4ae9b68803b54c7d01fa2a90447e6ffd58a32b691bf1f33fde932d928d9076ce",
+    "file": "4ae9b68803b54c7d01fa2a90447e6ffd58a32b691bf1f33fde932d928d9076ce.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Square-White-512x512.png",
+    "bytes": 27562,
+    "sha256": "9169ab2d21aba4c382731f6420a3888017eb8d46b51511c843532f8bb230605c",
+    "file": "9169ab2d21aba4c382731f6420a3888017eb8d46b51511c843532f8bb230605c.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Black-1024x410.png",
+    "bytes": 107524,
+    "sha256": "34d774307713f69b659abfe3580c1f21017b36d7942a842d21d925208d83f43d",
+    "file": "34d774307713f69b659abfe3580c1f21017b36d7942a842d21d925208d83f43d.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Black-512x205.png",
+    "bytes": 36743,
+    "sha256": "b81736edff1091ffaf32596083bef34f7498950787a8110291fed7283d3dc62b",
+    "file": "b81736edff1091ffaf32596083bef34f7498950787a8110291fed7283d3dc62b.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Gold-1024x410.png",
+    "bytes": 330836,
+    "sha256": "09eb0b3906a83f5dfea3918f2ea13c6efef0a178836f2ff651daea6f85004158",
+    "file": "09eb0b3906a83f5dfea3918f2ea13c6efef0a178836f2ff651daea6f85004158.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Gold-128x51.png",
+    "bytes": 11259,
+    "sha256": "336273f6c3022296bd25fbb95d53bede5a2083e74f220199e246c17a2004743b",
+    "file": "336273f6c3022296bd25fbb95d53bede5a2083e74f220199e246c17a2004743b.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Gold-256x102.png",
+    "bytes": 32629,
+    "sha256": "f1917289543ad1596bf14c656a9301944cb765fb1ca111d78c767f06748ae914",
+    "file": "f1917289543ad1596bf14c656a9301944cb765fb1ca111d78c767f06748ae914.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Gold-384x154.png",
+    "bytes": 63217,
+    "sha256": "38c5859f05f511169cfac3f8e7504dbc4197d45e8cbf96b9210b22eef9d036f7",
+    "file": "38c5859f05f511169cfac3f8e7504dbc4197d45e8cbf96b9210b22eef9d036f7.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Gold-512x205.png",
+    "bytes": 101821,
+    "sha256": "a9184ae0f4382a9fca832fff40bd43c8630298c43f3c3cc36c965d32d2d8b0aa",
+    "file": "a9184ae0f4382a9fca832fff40bd43c8630298c43f3c3cc36c965d32d2d8b0aa.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-Gold-768x307.png",
+    "bytes": 201424,
+    "sha256": "92fe1870ff241c9f43138a1467e8d677da0ce6118cae1b6e539dd94012818b39",
+    "file": "92fe1870ff241c9f43138a1467e8d677da0ce6118cae1b6e539dd94012818b39.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-White-1024x410.png",
+    "bytes": 77148,
+    "sha256": "50c07f9856a5d27c9d829b2918fb63853e8e6821b95cd0d155f84c604ae405a8",
+    "file": "50c07f9856a5d27c9d829b2918fb63853e8e6821b95cd0d155f84c604ae405a8.png",
+    "content_type": "image/png"
+  },
+  {
+    "key": "shared/brand/logo-kits/VRX/VRX-Official-Horizontal-White-512x205.png",
+    "bytes": 27278,
+    "sha256": "a9f7add087e70ae031dde7bfc26c64e331820326c930c261e3d81ad4f68fb8e1",
+    "file": "a9f7add087e70ae031dde7bfc26c64e331820326c930c261e3d81ad4f68fb8e1.png",
+    "content_type": "image/png"
+  }
+]

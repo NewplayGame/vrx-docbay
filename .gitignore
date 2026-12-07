@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.docbay-media/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+__pycache__/
+.DS_Store
